@@ -1,0 +1,25 @@
+INFO: project3_vacuum: Starting controller: /Users/srihithsingam/miniforge3/envs/cs3630_p3/bin/python -u project3_vacuum.py
+P3 WEBOTS READY | student code: /Users/srihithsingam/Downloads/project3_student_version/main.py | mode=POLICY seed=3630 start=8 steps=8
+Webots will call your main.py for the control tape, policy, transition model and MPE.
+Integration-test mode enabled: running POLICY with seed 3630.
+POLICY from policy_iteration(): 1:1->2 2:2->3 3:2->1 4:4->2 5:5->2 6:6->2 7:7->6 8:8->9 9:9->2   V(8)=77.63
+P3 RUN START | mode=POLICY seed=3630 start=8 steps=8
+[POLICY] step 1/8 | room 8 (bathroom) | action 8->9 | intended 9 | sampled 9 (p=0.93) | light raw=0.22 level=dark | reward +0 | total 0
+[POLICY] step 2/8 | room 9 (stairs area) | action 9->2 | intended 2 | sampled 2 (p=0.90) | light raw=0.40 level=medium | reward +0 | total 0
+[POLICY] step 3/8 | room 2 (corridor) | action 2->3 | intended 3 | sampled 3 (p=0.88) | light raw=0.73 level=light | reward +10 | total 10
+policy chose 2->1 in room 3: not a doorway from room 3, so the robot stays and collects the kitchen reward again (p=1.00)
+[POLICY] step 4/8 | room 3 (kitchen) | action 2->1 | intended 1 | sampled 3 (p=1.00) | light raw=0.77 level=light | reward +10 | total 20
+policy chose 2->1 in room 3: not a doorway from room 3, so the robot stays and collects the kitchen reward again (p=1.00)
+[POLICY] step 5/8 | room 3 (kitchen) | action 2->1 | intended 1 | sampled 3 (p=1.00) | light raw=0.78 level=light | reward +10 | total 30
+policy chose 2->1 in room 3: not a doorway from room 3, so the robot stays and collects the kitchen reward again (p=1.00)
+[POLICY] step 6/8 | room 3 (kitchen) | action 2->1 | intended 1 | sampled 3 (p=1.00) | light raw=0.62 level=medium | reward +10 | total 40
+policy chose 2->1 in room 3: not a doorway from room 3, so the robot stays and collects the kitchen reward again (p=1.00)
+[POLICY] step 7/8 | room 3 (kitchen) | action 2->1 | intended 1 | sampled 3 (p=1.00) | light raw=0.74 level=light | reward +10 | total 50
+policy chose 2->1 in room 3: not a doorway from room 3, so the robot stays and collects the kitchen reward again (p=1.00)
+[POLICY] step 8/8 | room 3 (kitchen) | action 2->1 | intended 1 | sampled 3 (p=1.00) | light raw=0.60 level=medium | reward +10 | total 60
+POLICY DONE seed=3630 start=8 steps=8 total_reward=60 rooms=8,9,2,3,3,3,3,3,3
+INTEGRATION POLICY seed=3630 matches the recorded expectation.
+PROJECT 3 WEBOTS INTEGRATION-TEST PASS (POLICY)
+Exported viewport image to /private/tmp/claude-501/-Users-srihithsingam/e9dd3e0d-970e-4378-9400-31103751314f/scratchpad/shots/policy3630.jpg
+INFO: project3_vacuum: Terminating.
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 2 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable

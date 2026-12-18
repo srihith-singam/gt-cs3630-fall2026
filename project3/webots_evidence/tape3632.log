@@ -1,0 +1,19 @@
+INFO: project3_vacuum: Starting controller: /Users/srihithsingam/miniforge3/envs/cs3630_p3/bin/python -u project3_vacuum.py
+P3 WEBOTS READY | student code: /Users/srihithsingam/Downloads/project3_student_version/main.py | mode=TAPE seed=3632 start=3 steps=7
+Webots will call your main.py for the control tape, policy, transition model and MPE.
+Integration-test mode enabled: running TAPE with seed 3632.
+TAPE from create_custom_action_sequence(): 3->2 2->6 6->7 7->6 6->2 2->3 3->2
+P3 RUN START | mode=TAPE seed=3632 start=3 steps=7
+[TAPE] step 1/7 | room 3 (kitchen) | action 3->2 | intended 2 | sampled 2 (p=0.90) | light raw=0.43 level=medium
+[TAPE] step 2/7 | room 2 (corridor) | action 2->6 | intended 6 | sampled 6 (p=0.93) | light raw=0.64 level=medium
+[TAPE] step 3/7 | room 6 (one-person office) | action 6->7 | intended 7 | sampled 7 (p=0.90) | light raw=0.58 level=medium
+[TAPE] step 4/7 | room 7 (one-person office) | action 7->6 | intended 6 | sampled 6 (p=0.96) | light raw=0.53 level=medium
+[TAPE] step 5/7 | room 6 (one-person office) | action 6->2 | intended 2 | sampled 2 (p=0.94) | light raw=0.47 level=medium
+[TAPE] step 6/7 | room 2 (corridor) | action 2->3 | intended 3 | sampled 3 (p=0.88) | light raw=0.60 level=medium
+[TAPE] step 7/7 | room 3 (kitchen) | action 3->2 | intended 2 | sampled 2 (p=0.90) | light raw=0.37 level=medium
+TAPE DONE seed=3632 final_room=2 rooms=3,2,6,7,6,2,3,2
+INTEGRATION TAPE seed=3632 rooms=3,2,6,7,6,2,3,2 (no recorded expectation for this seed; structural checks only)
+PROJECT 3 WEBOTS INTEGRATION-TEST PASS (TAPE)
+Exported viewport image to /private/tmp/claude-501/-Users-srihithsingam/e9dd3e0d-970e-4378-9400-31103751314f/scratchpad/shots/tape3632.jpg
+INFO: project3_vacuum: Terminating.
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 2 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable

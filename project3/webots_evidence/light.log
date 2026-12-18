@@ -1,0 +1,50 @@
+INFO: project3_vacuum: Starting controller: /Users/srihithsingam/miniforge3/envs/cs3630_p3/bin/python -u project3_vacuum.py
+P3 WEBOTS READY | student code: /Users/srihithsingam/Downloads/project3_student_version/main.py | mode=LIGHT seed=3630 start=9 steps=0
+Webots will call your main.py for the control tape, policy, transition model and MPE.
+Keys: P policy  C custom policy  T tape  L light  M mpe  1-9 start room  R replay  (a mode key again = next seed)
+P3 RUN START | mode=LIGHT start=9
+[LIGHT] room 9 (stairs area) | raw=0.29 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.24 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.27 | level=dark
+Exported viewport image to /private/tmp/claude-501/-Users-srihithsingam/e9dd3e0d-970e-4378-9400-31103751314f/scratchpad/shots/light9.jpg
+[LIGHT] room 9 (stairs area) | raw=0.25 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.29 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.21 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.21 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.20 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.25 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.23 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.25 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.27 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.30 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.31 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.31 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.24 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.28 | level=dark
+[LIGHT] room 9 (stairs area) | raw=0.25 | level=dark
+[KEYS] pressing 3 at t=22.0s
+[LIGHT] driving to room 3 (kitchen)
+[LIGHT] room 3 (kitchen) | raw=0.59 | level=medium
+[LIGHT] room 3 (kitchen) | raw=0.67 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.77 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.73 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.69 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.73 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.76 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.80 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.79 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.70 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.74 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.82 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.78 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.70 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.75 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.66 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.78 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.71 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.84 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.71 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.70 | level=light
+[LIGHT] room 3 (kitchen) | raw=0.64 | level=medium
+INFO: project3_vacuum: Terminating.
+UNSUPPORTED (log once): POSSIBLE ISSUE: unit 2 GLD_TEXTURE_INDEX_2D is unloadable and bound to sampler type (Float) - using zero texture because texture unloadable
